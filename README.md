@@ -40,9 +40,48 @@
 
 ## About Me
 
-I serve as **Chief Technology Officer (CTO)** at **[Glocious Infotech Pvt. Ltd.](https://www.glocious.com)**, where I lead software architecture, engineering delivery, and technical infrastructure — bridging executive technology strategy with hands-on AI and full-stack product development.
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p><sub><strong>TECH DESK DISPATCH</strong> &nbsp;·&nbsp; ENGINEERING &amp; LEADERSHIP BRIEF</sub></p>
+      <h4>HANDS-ON CTO STILL REFUSES TO STOP SHIPPING PRODUCTION CODE</h4>
+      <p>
+        At <strong><a href="https://www.glocious.com">Glocious Infotech Pvt. Ltd.</a></strong>, <strong>Rahul Sanskar</strong> operates at an uncommon intersection: leading software architecture, server infrastructure, and engineering delivery as <strong>Chief Technology Officer</strong> while still building Python backends, multi-agent AI pipelines, and interactive Next.js platforms himself.
+      </p>
+      <p>
+        Between procuring and configuring production servers, integrating enterprise <strong>SMS, RCS, IVR, and Voice</strong> communication channels, supporting implementation teams, and aligning with digital marketing and creative teams, he is currently architecting <strong>PingDoot</strong> — an upcoming AI-first unified business communication platform.
+      </p>
+      <blockquote>
+        <em>"Architecture is only impressive when it holds up in production."</em>
+      </blockquote>
+      <p><sub>Currently open to enterprise technology partnerships, applied AI collaborations, and architecture discussions.</sub></p>
+    </td>
+    <td width="42%" valign="top">
+      <p><sub><strong>EXECUTIVE SNAPSHOT</strong> &nbsp;·&nbsp; AT A GLANCE</sub></p>
 
-My day-to-day work spans the full lifecycle of production systems: designing backend services and AI workflows, procuring and configuring production servers, integrating enterprise communication channels (**SMS, RCS, IVR, and Voice**), supporting implementation teams, and aligning engineering execution with digital marketing and creative teams. On the hands-on side, I focus deeply on **Python**, **AI/ML & multi-agent automation**, **high-performance backend engineering**, **modern web architecture**, and **database systems** built to scale reliably in production.
+```yaml
+Role:        CTO @ Glocious Infotech
+Focus:       AI Systems & Full-Stack
+Flagship:    PingDoot (In Development)
+
+Core Stack:
+  - Python, FastAPI, Django
+  - TypeScript, React, Next.js
+  - Multi-Agent AI, RAG, PyTorch
+
+Operations:
+  - Architecture & Engineering Delivery
+  - Server Procurement & Linux Infra
+  - SMS, RCS, IVR & Voice Integrations
+
+Principle:
+  "Build it clean. Scale it reliably.
+   Make the experience unmistakable."
+```
+
+</td>
+  </tr>
+</table>
 
 <div align="center">
   <img
