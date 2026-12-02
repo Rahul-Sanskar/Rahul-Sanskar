@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 156" width="900" height="156" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0D1326" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111A2E" />
+      <stop offset="100%" stop-color="#0D1424" />
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+    <linearGradient id="blueBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="purpleBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .tag {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+    }
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      fill: #F8FAFC;
+    }
+    .desc {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #94A3B8;
+    }
+    .meta {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      fill: #CBD5E1;
+    }
+  </style>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="898" height="154" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Pillar 1: Technology Leadership -->
+  <g transform="translate(18, 16)">
+    <rect width="276" height="124" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <rect x="0" y="0" width="276" height="3" rx="1.5" fill="url(#cyanBar)" />
+    <circle cx="20" cy="24" r="3.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="28" class="tag" fill="#22D3EE">01 // CTO &amp; ARCHITECTURE</text>
+    <text x="18" y="54" class="title">Technology Leadership</text>
+    <text x="18" y="75" class="desc">Engineering delivery, server procurement,</text>
+    <text x="18" y="92" class="desc">infrastructure setup &amp; cross-team execution.</text>
+    <text x="18" y="112" class="meta">Glocious Infotech · Production Systems</text>
+  </g>
+
+  <!-- Pillar 2: AI & Multi-Agent Engineering -->
+  <g transform="translate(312, 16)">
+    <rect width="276" height="124" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <rect x="0" y="0" width="276" height="3" rx="1.5" fill="url(#blueBar)" />
+    <circle cx="20" cy="24" r="3.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="0.9s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="28" class="tag" fill="#38BDF8">02 // APPLIED AI &amp; ML</text>
+    <text x="18" y="54" class="title">AI &amp; Automation Systems</text>
+    <text x="18" y="75" class="desc">Multi-agent orchestration, RAG pipelines,</text>
+    <text x="18" y="92" class="desc">deepfake &amp; fraud detection, LLM workflows.</text>
+    <text x="18" y="112" class="meta">Python · PyTorch · FAISS · LangChain</text>
+  </g>
+
+  <!-- Pillar 3: Full-Stack & Omnichannel -->
+  <g transform="translate(606, 16)">
+    <rect width="276" height="124" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <rect x="0" y="0" width="276" height="3" rx="1.5" fill="url(#purpleBar)" />
+    <circle cx="20" cy="24" r="3.5" fill="#A855F7">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="32" y="28" class="tag" fill="#A855F7">03 // FULL-STACK &amp; COMMS</text>
+    <text x="18" y="54" class="title">Backend &amp; Omnichannel</text>
+    <text x="18" y="75" class="desc">WhatsApp, SMS, RCS, Voice &amp; IVR APIs,</text>
+    <text x="18" y="92" class="desc">real-time WebSockets &amp; modern web apps.</text>
+    <text x="18" y="112" class="meta">FastAPI · Next.js · TypeScript · Docker</text>
+  </g>
+</svg>
