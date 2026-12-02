@@ -10,7 +10,7 @@
 <!-- Animated Typing Introduction -->
 <a href="https://rahulsanskarportfolio.netlify.app" target="_blank" rel="noopener noreferrer">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Chief+Technology+Officer+%40+Glocious+Infotech;Building+AI-Powered+Products+%26+Multi-Agent+Systems;Technology+Leadership%2C+Architecture+%26+Infrastructure;Full-Stack+Engineering%2C+Backend+APIs+%26+Automation;Turning+Ideas+Into+Production-Ready+Software"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=FACC15&center=true&vCenter=true&width=700&lines=Chief+Technology+Officer+%40+Glocious+Infotech;Building+AI-Powered+Products+%26+Multi-Agent+Systems;Technology+Leadership%2C+Architecture+%26+Infrastructure;Full-Stack+Engineering%2C+Backend+APIs+%26+Automation;Turning+Ideas+Into+Production-Ready+Software"
     alt="Animated introduction of Rahul Sanskar's leadership and engineering focus"
   />
 </a>
@@ -18,19 +18,19 @@
 <!-- Verified Professional Links (Single Balanced Row) -->
 <p align="center">
   <a href="https://rahulsanskarportfolio.netlify.app" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=netlify&logoColor=F8FAFC" alt="Portfolio Website" />
+    <img src="https://img.shields.io/badge/Portfolio-CA8A04?style=for-the-badge&logo=netlify&logoColor=FEFCE8" alt="Portfolio Website" />
   </a>
   <a href="https://www.linkedin.com/in/rahul-sanskar/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0369A1?style=for-the-badge" alt="LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge" alt="LinkedIn Profile" />
   </a>
   <a href="https://github.com/Rahul-Sanskar" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-1E2430?style=for-the-badge&logo=github&logoColor=FACC15" alt="GitHub Profile" />
   </a>
   <a href="https://www.glocious.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Glocious%20Infotech-4C1D95?style=for-the-badge" alt="Glocious Infotech" />
+    <img src="https://img.shields.io/badge/Glocious%20Infotech-0369A1?style=for-the-badge" alt="Glocious Infotech" />
   </a>
   <a href="mailto:rahulsanskar1607@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email Rahul Sanskar" />
+    <img src="https://img.shields.io/badge/Email-141923?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email Rahul Sanskar" />
   </a>
 </p>
 
@@ -43,40 +43,41 @@
 <table>
   <tr>
     <td width="58%" valign="top">
-      <p><sub><strong>TECH DESK DISPATCH</strong> &nbsp;·&nbsp; ENGINEERING &amp; LEADERSHIP BRIEF</sub></p>
-      <h4>HANDS-ON CTO STILL REFUSES TO STOP SHIPPING PRODUCTION CODE</h4>
+      <p><sub><strong>EXECUTIVE PROFILE</strong> &nbsp;·&nbsp; TECHNOLOGY LEADERSHIP &amp; APPLIED AI</sub></p>
+      <h4>BRIDGING EXECUTIVE TECHNOLOGY STRATEGY WITH HANDS-ON AI &amp; SYSTEMS ENGINEERING</h4>
       <p>
-        At <strong><a href="https://www.glocious.com">Glocious Infotech Pvt. Ltd.</a></strong>, <strong>Rahul Sanskar</strong> operates at an uncommon intersection: leading software architecture, server infrastructure, and engineering delivery as <strong>Chief Technology Officer</strong> while still building Python backends, multi-agent AI pipelines, and interactive Next.js platforms himself.
+        As <strong>Chief Technology Officer</strong> at <strong><a href="https://www.glocious.com">Glocious Infotech Pvt. Ltd.</a></strong>, I lead software architecture, engineering execution, and technical infrastructure — translating product vision into resilient, production-grade software.
       </p>
       <p>
-        Between procuring and configuring production servers, integrating enterprise <strong>SMS, RCS, IVR, and Voice</strong> communication channels, supporting implementation teams, and aligning with digital marketing and creative teams, he is currently architecting <strong>PingDoot</strong> — an upcoming AI-first unified business communication platform.
+        My role spans end-to-end technical delivery: designing scalable backend and AI systems, overseeing server procurement and Linux deployment infrastructure, integrating enterprise <strong>SMS, RCS, IVR, and Voice</strong> platforms, supporting implementation teams, and aligning engineering roadmaps with digital marketing and creative leadership. Alongside executive oversight, I remain deeply hands-on — currently architecting <strong>PingDoot</strong>, an upcoming AI-first unified business communication platform, while building software across Python, TypeScript, and modern AI frameworks.
       </p>
       <blockquote>
-        <em>"Architecture is only impressive when it holds up in production."</em>
+        <em>"Strong technology leadership is measured by systems that perform reliably at scale."</em>
       </blockquote>
-      <p><sub>Currently open to enterprise technology partnerships, applied AI collaborations, and architecture discussions.</sub></p>
+      <p><sub>Open to enterprise technology partnerships, AI architecture collaborations, and strategic engineering initiatives.</sub></p>
     </td>
     <td width="42%" valign="top">
-      <p><sub><strong>EXECUTIVE SNAPSHOT</strong> &nbsp;·&nbsp; AT A GLANCE</sub></p>
+      <p><sub><strong>EXECUTIVE BRIEF</strong> &nbsp;·&nbsp; SYSTEM OVERVIEW</sub></p>
 
 ```yaml
-Role:        CTO @ Glocious Infotech
+Title:       Chief Technology Officer
+Company:     Glocious Infotech Pvt. Ltd.
 Focus:       AI Systems & Full-Stack
 Flagship:    PingDoot (In Development)
 
-Core Stack:
-  - Python, FastAPI, Django
+Engineering:
+  - Python, FastAPI, Django, SQL
   - TypeScript, React, Next.js
   - Multi-Agent AI, RAG, PyTorch
 
-Operations:
-  - Architecture & Engineering Delivery
-  - Server Procurement & Linux Infra
-  - SMS, RCS, IVR & Voice Integrations
+Leadership:
+  - Technical Strategy & Delivery
+  - Server Infrastructure & DevOps
+  - SMS, RCS, IVR & Voice Platforms
 
-Principle:
-  "Build it clean. Scale it reliably.
-   Make the experience unmistakable."
+Ethos:
+  "Architect for scale. Ship with
+   discipline. Deliver real impact."
 ```
 
 </td>
@@ -104,9 +105,9 @@ Principle:
     <td>
       <h3>PingDoot — AI-First Unified Business Communication Platform</h3>
       <p>
-        <img src="https://img.shields.io/badge/Status-In%20Active%20Development-0E7490?style=flat-square" alt="In Active Development" />
-        <img src="https://img.shields.io/badge/Organization-Glocious%20Infotech-1E1B4B?style=flat-square" alt="Glocious Infotech" />
-        <img src="https://img.shields.io/badge/Core%20Platform-Private%20Repository-334155?style=flat-square" alt="Private Repository" />
+        <img src="https://img.shields.io/badge/Status-In%20Active%20Development-CA8A04?style=flat-square&labelColor=141923" alt="In Active Development" />
+        <img src="https://img.shields.io/badge/Organization-Glocious%20Infotech-0284C7?style=flat-square&labelColor=141923" alt="Glocious Infotech" />
+        <img src="https://img.shields.io/badge/Core%20Platform-Private%20Repository-334155?style=flat-square&labelColor=141923" alt="Private Repository" />
       </p>
       <p>
         An upcoming enterprise communication platform under active development at <strong>Glocious Infotech</strong>, architected to unify <strong>WhatsApp Business, SMS, RCS, Voice Calls, IVR</strong>, and <strong>AI-powered communication automation</strong> into a single omnichannel stack. <em>(Currently in active product development — not yet publicly released.)</em>
@@ -130,8 +131,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/multiagentai">Autonomous Social Media Growth Agent</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Multi--Agent%20AI-0F172A?style=flat-square&logo=python&logoColor=22D3EE" alt="Multi-Agent AI" />
-        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+        <img src="https://img.shields.io/badge/Multi--Agent%20AI-141923?style=flat-square&logo=python&logoColor=FACC15" alt="Multi-Agent AI" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0284C7?style=flat-square" alt="Public Repository" />
       </p>
       <p>
         Production-grade multi-agent AI system that analyzes posting history, benchmarks competitors, builds a <strong>FAISS RAG index</strong>, generates multi-platform content calendars with LLM copy/hashtags, supports human review, and automates publishing across LinkedIn, X, and Instagram.
@@ -141,8 +142,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/FraudGuard-AI">FraudGuard AI</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/AI%20Security-0F172A?style=flat-square&logo=pytorch&logoColor=A855F7" alt="AI Security" />
-        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+        <img src="https://img.shields.io/badge/AI%20Security-141923?style=flat-square&logo=pytorch&logoColor=FACC15" alt="AI Security" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0284C7?style=flat-square" alt="Public Repository" />
       </p>
       <p>
         Multimodal AI fraud detection platform engineered to detect <strong>deepfake images and videos</strong>, <strong>synthetic voice spoofing</strong>, <strong>document tampering</strong>, and <strong>Business Email Compromise (BEC)</strong> using FinBERT, paired with live webcam and audio analysis.
@@ -154,8 +155,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/hangout-hangman-backend">HangOut Realtime Multiplayer Backend</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Realtime%20Backend-0F172A?style=flat-square&logo=fastapi&logoColor=22D3EE" alt="Realtime Backend" />
-        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+        <img src="https://img.shields.io/badge/Realtime%20Backend-141923?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="Realtime Backend" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0284C7?style=flat-square" alt="Public Repository" />
       </p>
       <p>
         Low-latency multiplayer backend engineered with <strong>FastAPI and WebSockets</strong>, featuring sub-20ms cached room/auth operations, JWT authentication, tuned SQLAlchemy connection pooling, Pydantic validation, and comprehensive automated test suites.
@@ -165,8 +166,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/TalentScout">TalentScout AI</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/LLM%20Assistant-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE" alt="LLM Assistant" />
-        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+        <img src="https://img.shields.io/badge/LLM%20Assistant-141923?style=flat-square&logo=langchain&logoColor=7DD3FC" alt="LLM Assistant" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0284C7?style=flat-square" alt="Public Repository" />
       </p>
       <p>
         Intelligent hiring assistant automating candidate screening through resume parsing, dynamic technical question generation, multilingual sentiment analysis, vector-backed retrieval, and structured performance reporting.
@@ -184,19 +185,19 @@ Principle:
   <tr>
     <td width="33.3%" valign="top">
       <h4>Emotunes</h4>
-      <p><img src="https://img.shields.io/badge/No%20Public%20Repo-1E293B?style=flat-square" alt="No Public Repository" /></p>
+      <p><img src="https://img.shields.io/badge/No%20Public%20Repo-1E2430?style=flat-square" alt="No Public Repository" /></p>
       <p>Real-time facial emotion detection and emotion-aware music recommendation experience integrated with the Spotify API.</p>
       <p><code>Python</code> · <code>TensorFlow</code> · <code>Keras</code> · <code>OpenCV</code> · <code>Django</code> · <code>MySQL</code></p>
     </td>
     <td width="33.3%" valign="top">
       <h4>Mediport</h4>
-      <p><img src="https://img.shields.io/badge/Client%20System-Private-1E293B?style=flat-square&labelColor=0F172A" alt="Client System Private" /></p>
+      <p><img src="https://img.shields.io/badge/Client%20System-Private-1E2430?style=flat-square&labelColor=141923" alt="Client System Private" /></p>
       <p>Hospital report generation and clinical analytics platform built for Vagus Hospital department workflows and reporting teams.</p>
       <p><code>Python</code> · <code>Django</code> · <code>MySQL</code> · <code>Pandas</code> · <code>Matplotlib</code> · <code>Docker</code></p>
     </td>
     <td width="33.3%" valign="top">
       <h4>CuminAI</h4>
-      <p><img src="https://img.shields.io/badge/Private%20Initiative-1E293B?style=flat-square" alt="Private Initiative" /></p>
+      <p><img src="https://img.shields.io/badge/Private%20Initiative-1E2430?style=flat-square" alt="Private Initiative" /></p>
       <p>Focused applied-AI software initiative developed privately without a public GitHub repository.</p>
       <p><code>Applied AI</code> · <code>Product R&amp;D</code></p>
     </td>
@@ -214,8 +215,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/Glocious-main-website">Glocious Infotech — Corporate Platform</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Next.js%20%26%20GSAP-0F172A?style=flat-square&logo=nextdotjs&logoColor=22D3EE" alt="Next.js and GSAP" />
-        <img src="https://img.shields.io/badge/Live-0E7490?style=flat-square" alt="Live Website" />
+        <img src="https://img.shields.io/badge/Next.js%20%26%20GSAP-141923?style=flat-square&logo=nextdotjs&logoColor=FACC15" alt="Next.js and GSAP" />
+        <img src="https://img.shields.io/badge/Live-CA8A04?style=flat-square" alt="Live Website" />
       </p>
       <p>
         Flagship B2B website for Glocious Infotech featuring fluid motion choreography, Lenis smooth scroll physics, and responsive enterprise service pages.
@@ -227,8 +228,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/Glocious-IVR-Website">Glocious IVR — Interactive 3D Platform</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/3D%20%26%20Telecom%20Web-0F172A?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="3D and Telecom Web" />
-        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+        <img src="https://img.shields.io/badge/3D%20%26%20Telecom%20Web-141923?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="3D and Telecom Web" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0284C7?style=flat-square" alt="Public Repository" />
       </p>
       <p>
         Animation-driven IVR solutions website pairing Next.js App Router performance with lazy-loaded Three.js 3D particle scenes, smooth scroll physics, and modular service architecture.
@@ -240,8 +241,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/My-Portfolio-Website">Rahul Sanskar — Interactive 3D Portfolio</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/WebGL%20%26%20Physics-0F172A?style=flat-square&logo=react&logoColor=22D3EE" alt="WebGL and Physics" />
-        <img src="https://img.shields.io/badge/Live-0E7490?style=flat-square" alt="Live Website" />
+        <img src="https://img.shields.io/badge/WebGL%20%26%20Physics-141923?style=flat-square&logo=react&logoColor=7DD3FC" alt="WebGL and Physics" />
+        <img src="https://img.shields.io/badge/Live-CA8A04?style=flat-square" alt="Live Website" />
       </p>
       <p>
         Open-source 3D developer portfolio featuring interactive WebGL character scenes, Rapier physics tech-stack spheres, and GSAP scroll timelines.
@@ -253,8 +254,8 @@ Principle:
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/rsbiz-redesign">RSBIZ Pvt. Ltd. — Corporate Website</a></h3>
       <p>
-        <img src="https://img.shields.io/badge/Corporate%20Web-0F172A?style=flat-square&logo=vite&logoColor=A855F7" alt="Corporate Web" />
-        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+        <img src="https://img.shields.io/badge/Corporate%20Web-141923?style=flat-square&logo=vite&logoColor=FACC15" alt="Corporate Web" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0284C7?style=flat-square" alt="Public Repository" />
       </p>
       <p>
         Editorial, high-contrast corporate website for RSBIZ Pvt. Ltd. (Communications, Digital &amp; Technology) built with motion reveals, animated service tickers, interactive FAQs, and enquiry handling.
@@ -330,13 +331,13 @@ Principle:
 <p align="center">
   <img
     height="172"
-    src="https://github-readme-stats-salesp07.vercel.app/api?username=Rahul-Sanskar&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1&ring_color=38bdf8"
+    src="https://github-readme-stats-salesp07.vercel.app/api?username=Rahul-Sanskar&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0e121a&title_color=facc15&icon_color=38bdf8&text_color=e2e8f0&ring_color=38bdf8"
     alt="Rahul Sanskar's live GitHub statistics"
   />
   &nbsp;
   <img
     height="172"
-    src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Rahul-Sanskar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0b1120&title_color=22d3ee&text_color=cbd5e1"
+    src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Rahul-Sanskar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0e121a&title_color=facc15&text_color=e2e8f0"
     alt="Rahul Sanskar's most used programming languages"
   />
 </p>
@@ -344,7 +345,7 @@ Principle:
 <!-- Live Contribution Streak -->
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=Rahul-Sanskar&theme=tokyonight&hide_border=true&background=0B1120&ring=22D3EE&fire=A855F7&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=1E293B"
+    src="https://streak-stats.demolab.com?user=Rahul-Sanskar&theme=tokyonight&hide_border=true&background=0E121A&ring=FACC15&fire=38BDF8&currStreakLabel=FACC15&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=232A38"
     alt="Rahul Sanskar's live GitHub contribution streak"
   />
 </p>
@@ -352,7 +353,7 @@ Principle:
 <!-- Live Contribution Activity Graph -->
 <p align="center">
   <img
-    src="https://github-activity-graph.vercel.app/graph?username=Rahul-Sanskar&bg_color=0b1120&color=cbd5e1&line=22d3ee&point=a855f7&area=true&area_color=38bdf8&hide_border=true&custom_title=Contribution%20Activity"
+    src="https://github-activity-graph.vercel.app/graph?username=Rahul-Sanskar&bg_color=0e121a&color=cbd5e1&line=38bdf8&point=facc15&area=true&area_color=38bdf8&hide_border=true&custom_title=Contribution%20Activity"
     alt="Rahul Sanskar's GitHub contribution activity graph"
     width="100%"
   />
@@ -381,12 +382,12 @@ Principle:
 
 <div align="center">
 
-**Open to technology partnerships, enterprise architecture discussions, and applied AI collaborations.**
+**Open to enterprise technology partnerships, AI systems architecture, and strategic engineering collaborations.**
 
 <br />
 
 <img
-  src="https://komarev.com/ghpvc/?username=Rahul-Sanskar&label=Profile+Views&color=0891b2&style=flat-square"
+  src="https://komarev.com/ghpvc/?username=Rahul-Sanskar&label=Profile+Views&color=0284c7&style=flat-square"
   alt="Profile views counter for Rahul-Sanskar"
 />
 

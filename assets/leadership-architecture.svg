@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" fill="none">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="160" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070C18" />
-      <stop offset="50%" stop-color="#0B1120" />
-      <stop offset="100%" stop-color="#0E152B" />
+      <stop offset="0%" stop-color="#090B10" />
+      <stop offset="50%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0E141D" />
     </linearGradient>
     <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#111C33" />
-      <stop offset="100%" stop-color="#0C1324" />
+      <stop offset="0%" stop-color="#141923" />
+      <stop offset="100%" stop-color="#0E121A" />
     </linearGradient>
-    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#0891B2" />
+    <linearGradient id="goldBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#EAB308" />
     </linearGradient>
-    <linearGradient id="blueBar" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="skyBar" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#7DD3FC" />
     </linearGradient>
-    <linearGradient id="purpleBar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#A855F7" />
+    <linearGradient id="blendBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
     <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.88" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
 
@@ -59,35 +59,34 @@
     }
   </style>
 
-  <!-- Outer Container -->
-  <rect x="1" y="1" width="898" height="158" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="158" rx="14" fill="url(#bgGrad)" stroke="#232A38" stroke-width="1.2" />
 
-  <!-- Pillar 1: Technology Leadership -->
+  <!-- Pillar 1: Technology Leadership (Warm Yellow / Gold) -->
   <g transform="translate(18, 17)">
-    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#232A38" stroke-width="1" />
     <g clip-path="url(#barClip1)">
-      <rect x="0" y="0" width="276" height="3.2" fill="url(#cyanBar)" />
+      <rect x="0" y="0" width="276" height="3.2" fill="url(#goldBar)" />
       <rect x="-80" y="0" width="80" height="3.2" fill="url(#shimmer)">
         <animate attributeName="x" values="-80;290;-80" dur="5.4s" repeatCount="indefinite" />
       </rect>
     </g>
-    <circle cx="20" cy="24" r="3.5" fill="#22D3EE" />
-    <circle cx="20" cy="24" r="3.5" fill="none" stroke="#22D3EE" stroke-width="1.1">
+    <circle cx="20" cy="24" r="3.5" fill="#FACC15" />
+    <circle cx="20" cy="24" r="3.5" fill="none" stroke="#FACC15" stroke-width="1.1">
       <animate attributeName="r" values="3.5;9;3.5" dur="2.8s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.85;0;0.85" dur="2.8s" repeatCount="indefinite" />
     </circle>
-    <text x="34" y="28" class="tag" fill="#22D3EE">01 // CTO &amp; ARCHITECTURE</text>
+    <text x="34" y="28" class="tag" fill="#FACC15">01 // CTO &amp; ARCHITECTURE</text>
     <text x="18" y="55" class="title">Technology Leadership</text>
     <text x="18" y="76" class="desc">Engineering delivery, server procurement,</text>
     <text x="18" y="93" class="desc">infrastructure setup &amp; cross-team execution.</text>
     <text x="18" y="114" class="meta">Glocious Infotech · Production Systems</text>
   </g>
 
-  <!-- Pillar 2: AI & Multi-Agent Engineering -->
+  <!-- Pillar 2: AI & Multi-Agent Engineering (Sky Light Blue) -->
   <g transform="translate(312, 17)">
-    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#232A38" stroke-width="1" />
     <g clip-path="url(#barClip2)">
-      <rect x="0" y="0" width="276" height="3.2" fill="url(#blueBar)" />
+      <rect x="0" y="0" width="276" height="3.2" fill="url(#skyBar)" />
       <rect x="-80" y="0" width="80" height="3.2" fill="url(#shimmer)">
         <animate attributeName="x" values="-80;290;-80" dur="5.4s" begin="1.8s" repeatCount="indefinite" />
       </rect>
@@ -97,28 +96,28 @@
       <animate attributeName="r" values="3.5;9;3.5" dur="2.8s" begin="0.9s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.85;0;0.85" dur="2.8s" begin="0.9s" repeatCount="indefinite" />
     </circle>
-    <text x="34" y="28" class="tag" fill="#38BDF8">02 // APPLIED AI &amp; ML</text>
+    <text x="34" y="28" class="tag" fill="#7DD3FC">02 // APPLIED AI &amp; ML</text>
     <text x="18" y="55" class="title">AI &amp; Automation Systems</text>
     <text x="18" y="76" class="desc">Multi-agent orchestration, RAG pipelines,</text>
     <text x="18" y="93" class="desc">deepfake &amp; fraud detection, LLM workflows.</text>
     <text x="18" y="114" class="meta">Python · PyTorch · FAISS · LangChain</text>
   </g>
 
-  <!-- Pillar 3: Full-Stack & Omnichannel -->
+  <!-- Pillar 3: Full-Stack & Omnichannel (Gold-to-Sky Accent) -->
   <g transform="translate(606, 17)">
-    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#232A38" stroke-width="1" />
     <g clip-path="url(#barClip3)">
-      <rect x="0" y="0" width="276" height="3.2" fill="url(#purpleBar)" />
+      <rect x="0" y="0" width="276" height="3.2" fill="url(#blendBar)" />
       <rect x="-80" y="0" width="80" height="3.2" fill="url(#shimmer)">
         <animate attributeName="x" values="-80;290;-80" dur="5.4s" begin="3.6s" repeatCount="indefinite" />
       </rect>
     </g>
-    <circle cx="20" cy="24" r="3.5" fill="#A855F7" />
-    <circle cx="20" cy="24" r="3.5" fill="none" stroke="#A855F7" stroke-width="1.1">
+    <circle cx="20" cy="24" r="3.5" fill="#FDE047" />
+    <circle cx="20" cy="24" r="3.5" fill="none" stroke="#7DD3FC" stroke-width="1.1">
       <animate attributeName="r" values="3.5;9;3.5" dur="2.8s" begin="1.8s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0.85;0;0.85" dur="2.8s" begin="1.8s" repeatCount="indefinite" />
     </circle>
-    <text x="34" y="28" class="tag" fill="#A855F7">03 // FULL-STACK &amp; COMMS</text>
+    <text x="34" y="28" class="tag" fill="#FDE047">03 // FULL-STACK &amp; COMMS</text>
     <text x="18" y="55" class="title">Backend &amp; Omnichannel</text>
     <text x="18" y="76" class="desc">WhatsApp, SMS, RCS, Voice &amp; IVR APIs,</text>
     <text x="18" y="93" class="desc">real-time WebSockets &amp; modern web apps.</text>

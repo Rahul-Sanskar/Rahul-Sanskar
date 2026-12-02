@@ -1,41 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 22" width="900" height="22" fill="none">
   <defs>
     <linearGradient id="divLine" x1="0" y1="11" x2="900" y2="11" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120" stop-opacity="0" />
-      <stop offset="16%" stop-color="#22D3EE" stop-opacity="0.7" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
-      <stop offset="84%" stop-color="#A855F7" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+      <stop offset="0%" stop-color="#090B10" stop-opacity="0" />
+      <stop offset="18%" stop-color="#FACC15" stop-opacity="0.78" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="1" />
+      <stop offset="82%" stop-color="#38BDF8" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#090B10" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="beamCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="1" />
-      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    <radialGradient id="beamGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEFCE8" stop-opacity="1" />
+      <stop offset="45%" stop-color="#FACC15" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="beamPurple" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FAF5FF" stop-opacity="1" />
-      <stop offset="45%" stop-color="#A855F7" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    <radialGradient id="beamSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="1" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </radialGradient>
   </defs>
 
-  <!-- Main Luminous Line -->
   <rect x="0" y="10" width="900" height="1.6" fill="url(#divLine)" />
 
-  <!-- Dual Counter-Travelling Data Pulses -->
-  <ellipse cx="120" cy="10.8" rx="52" ry="4" fill="url(#beamCyan)">
+  <ellipse cx="120" cy="10.8" rx="52" ry="4" fill="url(#beamGold)">
     <animate attributeName="cx" values="90;810;90" dur="6.4s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0.15;1;0.15" dur="6.4s" repeatCount="indefinite" />
   </ellipse>
-  <ellipse cx="780" cy="10.8" rx="46" ry="3.6" fill="url(#beamPurple)">
+  <ellipse cx="780" cy="10.8" rx="48" ry="3.8" fill="url(#beamSky)">
     <animate attributeName="cx" values="810;90;810" dur="6.4s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0.15;0.95;0.15" dur="6.4s" repeatCount="indefinite" />
   </ellipse>
 
-  <!-- Center Telemetry Diamond -->
   <g transform="translate(450, 10.8)">
-    <polygon points="0,-5 5,0 0,5 -5,0" fill="#0B1120" stroke="#38BDF8" stroke-width="1.3" />
-    <circle cx="0" cy="0" r="1.8" fill="#22D3EE">
+    <polygon points="0,-5 5,0 0,5 -5,0" fill="#0D1117" stroke="#FACC15" stroke-width="1.3" />
+    <circle cx="0" cy="0" r="1.8" fill="#7DD3FC">
       <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite" />
     </circle>
   </g>
