@@ -2,7 +2,7 @@
 
 <!-- Animated Hero Banner -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E1B4B,80:0E7490,100:22D3EE&height=210&section=header&text=Rahul%20Sanskar&fontSize=48&fontColor=F8FAFC&fontAlignY=36&desc=CTO%20%7C%20AI%20%26%20Full-Stack%20Developer&descSize=19&descAlignY=58&animation=fadeIn"
+  src="./assets/hero-banner.svg"
   alt="Rahul Sanskar — CTO | AI and Full-Stack Developer"
   width="100%"
 />
@@ -15,24 +15,22 @@
   />
 </a>
 
-<br />
-
-<!-- Verified Professional Links -->
+<!-- Verified Professional Links (Single Balanced Row) -->
 <p align="center">
   <a href="https://rahulsanskarportfolio.netlify.app" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-0E7490?style=for-the-badge&logo=netlify&logoColor=22D3EE&labelColor=0F172A" alt="Portfolio Website" />
+    <img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=netlify&logoColor=F8FAFC" alt="Portfolio Website" />
   </a>
   <a href="https://www.linkedin.com/in/rahul-sanskar/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0369A1?style=for-the-badge&labelColor=0F172A" alt="LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-0369A1?style=for-the-badge" alt="LinkedIn Profile" />
   </a>
   <a href="https://github.com/Rahul-Sanskar" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-Rahul--Sanskar-1E293B?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0F172A" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub Profile" />
   </a>
   <a href="https://www.glocious.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/CTO%20%40-Glocious%20Infotech-4C1D95?style=for-the-badge&labelColor=0F172A" alt="Glocious Infotech" />
+    <img src="https://img.shields.io/badge/Glocious%20Infotech-4C1D95?style=for-the-badge" alt="Glocious Infotech" />
   </a>
   <a href="mailto:rahulsanskar1607@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0F172A" alt="Email Rahul Sanskar" />
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email Rahul Sanskar" />
   </a>
 </p>
 
@@ -73,6 +71,9 @@ My day-to-day work spans the full lifecycle of production systems: designing bac
       </p>
       <p>
         An upcoming enterprise communication platform under active development at <strong>Glocious Infotech</strong>, architected to unify <strong>WhatsApp Business, SMS, RCS, Voice Calls, IVR</strong>, and <strong>AI-powered communication automation</strong> into a single omnichannel stack. <em>(Currently in active product development — not yet publicly released.)</em>
+      </p>
+      <p align="center">
+        <img src="./assets/pingdoot-ecosystem.svg" alt="PingDoot AI-First Omnichannel Communication Architecture" width="100%" />
       </p>
       <p>
         <strong>Focus Areas:</strong> Omnichannel Messaging · Cloud Telephony &amp; IVR Routing · AI Workflow Automation · Scalable Backend Infrastructure
@@ -303,8 +304,8 @@ My day-to-day work spans the full lifecycle of production systems: designing bac
 />
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,25:0E7490,65:1E1B4B,100:0B1120&height=110&section=footer"
-  alt=""
+  src="./assets/footer-wave.svg"
+  alt="Rahul Sanskar — CTO and AI Engineer at Glocious Infotech"
   width="100%"
 />
 

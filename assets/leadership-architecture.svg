@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 156" width="900" height="156" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="156" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090E1A" />
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C18" />
       <stop offset="50%" stop-color="#0B1120" />
-      <stop offset="100%" stop-color="#0D1326" />
+      <stop offset="100%" stop-color="#0E152B" />
     </linearGradient>
     <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#111A2E" />
-      <stop offset="100%" stop-color="#0D1424" />
+      <stop offset="0%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#0C1324" />
     </linearGradient>
     <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22D3EE" />
@@ -21,6 +21,15 @@
       <stop offset="0%" stop-color="#818CF8" />
       <stop offset="100%" stop-color="#A855F7" />
     </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="barClip1"><rect x="0" y="0" width="276" height="3.2" rx="1.6" /></clipPath>
+    <clipPath id="barClip2"><rect x="0" y="0" width="276" height="3.2" rx="1.6" /></clipPath>
+    <clipPath id="barClip3"><rect x="0" y="0" width="276" height="3.2" rx="1.6" /></clipPath>
   </defs>
 
   <style>
@@ -32,7 +41,7 @@
     }
     .title {
       font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
-      font-size: 15.5px;
+      font-size: 16px;
       font-weight: 700;
       fill: #F8FAFC;
     }
@@ -50,48 +59,69 @@
     }
   </style>
 
-  <!-- Outer container -->
-  <rect x="1" y="1" width="898" height="154" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1" />
+  <!-- Outer Container -->
+  <rect x="1" y="1" width="898" height="158" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.2" />
 
   <!-- Pillar 1: Technology Leadership -->
-  <g transform="translate(18, 16)">
-    <rect width="276" height="124" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
-    <rect x="0" y="0" width="276" height="3" rx="1.5" fill="url(#cyanBar)" />
-    <circle cx="20" cy="24" r="3.5" fill="#22D3EE">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite" />
+  <g transform="translate(18, 17)">
+    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <g clip-path="url(#barClip1)">
+      <rect x="0" y="0" width="276" height="3.2" fill="url(#cyanBar)" />
+      <rect x="-80" y="0" width="80" height="3.2" fill="url(#shimmer)">
+        <animate attributeName="x" values="-80;290;-80" dur="5.4s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <circle cx="20" cy="24" r="3.5" fill="#22D3EE" />
+    <circle cx="20" cy="24" r="3.5" fill="none" stroke="#22D3EE" stroke-width="1.1">
+      <animate attributeName="r" values="3.5;9;3.5" dur="2.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.85;0;0.85" dur="2.8s" repeatCount="indefinite" />
     </circle>
-    <text x="32" y="28" class="tag" fill="#22D3EE">01 // CTO &amp; ARCHITECTURE</text>
-    <text x="18" y="54" class="title">Technology Leadership</text>
-    <text x="18" y="75" class="desc">Engineering delivery, server procurement,</text>
-    <text x="18" y="92" class="desc">infrastructure setup &amp; cross-team execution.</text>
-    <text x="18" y="112" class="meta">Glocious Infotech · Production Systems</text>
+    <text x="34" y="28" class="tag" fill="#22D3EE">01 // CTO &amp; ARCHITECTURE</text>
+    <text x="18" y="55" class="title">Technology Leadership</text>
+    <text x="18" y="76" class="desc">Engineering delivery, server procurement,</text>
+    <text x="18" y="93" class="desc">infrastructure setup &amp; cross-team execution.</text>
+    <text x="18" y="114" class="meta">Glocious Infotech · Production Systems</text>
   </g>
 
   <!-- Pillar 2: AI & Multi-Agent Engineering -->
-  <g transform="translate(312, 16)">
-    <rect width="276" height="124" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
-    <rect x="0" y="0" width="276" height="3" rx="1.5" fill="url(#blueBar)" />
-    <circle cx="20" cy="24" r="3.5" fill="#38BDF8">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="0.9s" repeatCount="indefinite" />
+  <g transform="translate(312, 17)">
+    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <g clip-path="url(#barClip2)">
+      <rect x="0" y="0" width="276" height="3.2" fill="url(#blueBar)" />
+      <rect x="-80" y="0" width="80" height="3.2" fill="url(#shimmer)">
+        <animate attributeName="x" values="-80;290;-80" dur="5.4s" begin="1.8s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <circle cx="20" cy="24" r="3.5" fill="#38BDF8" />
+    <circle cx="20" cy="24" r="3.5" fill="none" stroke="#38BDF8" stroke-width="1.1">
+      <animate attributeName="r" values="3.5;9;3.5" dur="2.8s" begin="0.9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.85;0;0.85" dur="2.8s" begin="0.9s" repeatCount="indefinite" />
     </circle>
-    <text x="32" y="28" class="tag" fill="#38BDF8">02 // APPLIED AI &amp; ML</text>
-    <text x="18" y="54" class="title">AI &amp; Automation Systems</text>
-    <text x="18" y="75" class="desc">Multi-agent orchestration, RAG pipelines,</text>
-    <text x="18" y="92" class="desc">deepfake &amp; fraud detection, LLM workflows.</text>
-    <text x="18" y="112" class="meta">Python · PyTorch · FAISS · LangChain</text>
+    <text x="34" y="28" class="tag" fill="#38BDF8">02 // APPLIED AI &amp; ML</text>
+    <text x="18" y="55" class="title">AI &amp; Automation Systems</text>
+    <text x="18" y="76" class="desc">Multi-agent orchestration, RAG pipelines,</text>
+    <text x="18" y="93" class="desc">deepfake &amp; fraud detection, LLM workflows.</text>
+    <text x="18" y="114" class="meta">Python · PyTorch · FAISS · LangChain</text>
   </g>
 
   <!-- Pillar 3: Full-Stack & Omnichannel -->
-  <g transform="translate(606, 16)">
-    <rect width="276" height="124" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
-    <rect x="0" y="0" width="276" height="3" rx="1.5" fill="url(#purpleBar)" />
-    <circle cx="20" cy="24" r="3.5" fill="#A855F7">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" begin="1.8s" repeatCount="indefinite" />
+  <g transform="translate(606, 17)">
+    <rect width="276" height="126" rx="10" fill="url(#cardGrad)" stroke="#1E293B" stroke-width="1" />
+    <g clip-path="url(#barClip3)">
+      <rect x="0" y="0" width="276" height="3.2" fill="url(#purpleBar)" />
+      <rect x="-80" y="0" width="80" height="3.2" fill="url(#shimmer)">
+        <animate attributeName="x" values="-80;290;-80" dur="5.4s" begin="3.6s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <circle cx="20" cy="24" r="3.5" fill="#A855F7" />
+    <circle cx="20" cy="24" r="3.5" fill="none" stroke="#A855F7" stroke-width="1.1">
+      <animate attributeName="r" values="3.5;9;3.5" dur="2.8s" begin="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.85;0;0.85" dur="2.8s" begin="1.8s" repeatCount="indefinite" />
     </circle>
-    <text x="32" y="28" class="tag" fill="#A855F7">03 // FULL-STACK &amp; COMMS</text>
-    <text x="18" y="54" class="title">Backend &amp; Omnichannel</text>
-    <text x="18" y="75" class="desc">WhatsApp, SMS, RCS, Voice &amp; IVR APIs,</text>
-    <text x="18" y="92" class="desc">real-time WebSockets &amp; modern web apps.</text>
-    <text x="18" y="112" class="meta">FastAPI · Next.js · TypeScript · Docker</text>
+    <text x="34" y="28" class="tag" fill="#A855F7">03 // FULL-STACK &amp; COMMS</text>
+    <text x="18" y="55" class="title">Backend &amp; Omnichannel</text>
+    <text x="18" y="76" class="desc">WhatsApp, SMS, RCS, Voice &amp; IVR APIs,</text>
+    <text x="18" y="93" class="desc">real-time WebSockets &amp; modern web apps.</text>
+    <text x="18" y="114" class="meta">FastAPI · Next.js · TypeScript · Docker</text>
   </g>
 </svg>

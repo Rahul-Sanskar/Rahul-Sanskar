@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 136" width="860" height="136" fill="none">
+  <defs>
+    <linearGradient id="hubBg" x1="0" y1="0" x2="860" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070D1B" />
+      <stop offset="50%" stop-color="#0C1428" />
+      <stop offset="100%" stop-color="#0A1224" />
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E7490" />
+      <stop offset="50%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#7E22CE" />
+    </linearGradient>
+    <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .node-label {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+      font-weight: 600;
+      fill: #E2E8F0;
+    }
+    .core-title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      fill: #F8FAFC;
+    }
+    .core-sub {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.8px;
+      fill: #22D3EE;
+    }
+    .col-head {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      fill: #64748B;
+    }
+  </style>
+
+  <!-- Container -->
+  <rect x="1" y="1" width="858" height="134" rx="12" fill="url(#hubBg)" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Column Headers -->
+  <text x="84" y="20" text-anchor="middle" class="col-head">OMNICHANNEL INPUTS</text>
+  <text x="430" y="20" text-anchor="middle" class="col-head">UNIFIED AI ENGINE</text>
+  <text x="762" y="20" text-anchor="middle" class="col-head">ENTERPRISE DELIVERY</text>
+
+  <!-- Central Ambient Glow -->
+  <ellipse cx="430" cy="74" rx="126" ry="52" fill="url(#coreHalo)" />
+
+  <!-- Animated Conduit Lines (Left Channels -> Center Hub) -->
+  <g stroke-width="1.3" fill="none">
+    <path id="p1" d="M 152 38 C 235 38, 260 66, 332 68" stroke="#22D3EE" stroke-opacity="0.4" />
+    <path id="p2" d="M 152 62 C 235 62, 260 72, 332 72" stroke="#38BDF8" stroke-opacity="0.4" />
+    <path id="p3" d="M 152 86 C 235 86, 260 76, 332 76" stroke="#818CF8" stroke-opacity="0.4" />
+    <path id="p4" d="M 152 110 C 235 110, 260 82, 332 80" stroke="#A855F7" stroke-opacity="0.4" />
+  </g>
+
+  <!-- Animated Data Packets Flowing In -->
+  <circle r="2.8" fill="#22D3EE">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M 152 38 C 235 38, 260 66, 332 68" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.8" fill="#38BDF8">
+    <animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite" path="M 152 62 C 235 62, 260 72, 332 72" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.4s" begin="0.6s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.8" fill="#818CF8">
+    <animateMotion dur="2.8s" begin="1.2s" repeatCount="indefinite" path="M 152 86 C 235 86, 260 76, 332 76" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.8s" begin="1.2s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.8" fill="#A855F7">
+    <animateMotion dur="2.5s" begin="1.8s" repeatCount="indefinite" path="M 152 110 C 235 110, 260 82, 332 80" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.5s" begin="1.8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Conduit Lines (Center Hub -> Right Outputs) -->
+  <g stroke-width="1.3" fill="none">
+    <path d="M 528 66 C 600 66, 616 44, 682 44" stroke="#22D3EE" stroke-opacity="0.45" />
+    <path d="M 528 74 C 600 74, 616 74, 682 74" stroke="#38BDF8" stroke-opacity="0.45" />
+    <path d="M 528 82 C 600 82, 616 104, 682 104" stroke="#A855F7" stroke-opacity="0.45" />
+  </g>
+
+  <!-- Animated Data Packets Flowing Out -->
+  <circle r="2.8" fill="#22D3EE">
+    <animateMotion dur="2.3s" begin="0.3s" repeatCount="indefinite" path="M 528 66 C 600 66, 616 44, 682 44" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.3s" begin="0.3s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.8" fill="#38BDF8">
+    <animateMotion dur="2.3s" begin="1.0s" repeatCount="indefinite" path="M 528 74 C 600 74, 616 74, 682 74" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.3s" begin="1.0s" repeatCount="indefinite" />
+  </circle>
+  <circle r="2.8" fill="#A855F7">
+    <animateMotion dur="2.3s" begin="1.7s" repeatCount="indefinite" path="M 528 82 C 600 82, 616 104, 682 104" />
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.3s" begin="1.7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Left Input Channel Pills -->
+  <g transform="translate(18, 28)">
+    <rect width="134" height="20" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="12" cy="10" r="2.5" fill="#22D3EE" />
+    <text x="24" y="13.5" class="node-label">WhatsApp Business</text>
+  </g>
+  <g transform="translate(18, 52)">
+    <rect width="134" height="20" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="12" cy="10" r="2.5" fill="#38BDF8" />
+    <text x="24" y="13.5" class="node-label">SMS &amp; RCS</text>
+  </g>
+  <g transform="translate(18, 76)">
+    <rect width="134" height="20" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="12" cy="10" r="2.5" fill="#818CF8" />
+    <text x="24" y="13.5" class="node-label">Cloud Voice</text>
+  </g>
+  <g transform="translate(18, 100)">
+    <rect width="134" height="20" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="12" cy="10" r="2.5" fill="#A855F7" />
+    <text x="24" y="13.5" class="node-label">Smart IVR</text>
+  </g>
+
+  <!-- Central Pulsing PingDoot Core -->
+  <g transform="translate(332, 42)">
+    <rect width="196" height="64" rx="12" fill="#0F172A" stroke="url(#coreGrad)" stroke-width="1.8">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite" />
+    </rect>
+    <text x="98" y="29" text-anchor="middle" class="core-title">PINGDOOT AI CORE</text>
+    <text x="98" y="48" text-anchor="middle" class="core-sub">GLOCIOUS · IN DEVELOPMENT</text>
+  </g>
+
+  <!-- Right Enterprise Output Pills -->
+  <g transform="translate(682, 33)">
+    <rect width="160" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="12" cy="11" r="2.5" fill="#22D3EE" />
+    <text x="24" y="14.5" class="node-label">AI Auto-Orchestration</text>
+  </g>
+  <g transform="translate(682, 63)">
+    <rect width="160" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="12" cy="11" r="2.5" fill="#38BDF8" />
+    <text x="24" y="14.5" class="node-label">Intelligent Routing</text>
+  </g>
+  <g transform="translate(682, 93)">
+    <rect width="160" height="22" rx="5" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="12" cy="11" r="2.5" fill="#A855F7" />
+    <text x="24" y="14.5" class="node-label">Unified Analytics</text>
+  </g>
+</svg>
