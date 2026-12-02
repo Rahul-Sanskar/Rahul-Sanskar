@@ -84,7 +84,7 @@ My day-to-day work spans the full lifecycle of production systems: designing bac
   </tr>
 </table>
 
-### Public Engineering & AI Repositories
+### Public AI & Backend Repositories
 
 <table>
   <tr>
@@ -124,21 +124,6 @@ My day-to-day work spans the full lifecycle of production systems: designing bac
       <p><code>Python</code> · <code>FastAPI</code> · <code>WebSockets</code> · <code>SQLAlchemy</code> · <code>JWT</code> · <code>Pytest</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Rahul-Sanskar/Glocious-IVR-Website">Glocious IVR &amp; Enterprise Web Platforms</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Enterprise%20Web%20%26%203D-0F172A?style=flat-square&logo=nextdotjs&logoColor=38BDF8" alt="Enterprise Web and 3D" />
-        <img src="https://img.shields.io/badge/Public%20Repos-0E7490?style=flat-square" alt="Public Repositories" />
-      </p>
-      <p>
-        Performance-optimized B2B web platforms for Glocious Infotech and its IVR solutions — combining Next.js App Router architecture, GSAP scroll choreography, Lenis smooth physics, and interactive Three.js 3D scenes.
-        <br />
-        <a href="https://github.com/Rahul-Sanskar/Glocious-main-website">Main Platform ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Rahul-Sanskar/Glocious-IVR-Website">IVR 3D Platform ↗</a>
-      </p>
-      <p><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>GSAP</code> · <code>Three.js</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/Rahul-Sanskar/TalentScout">TalentScout AI</a></h3>
       <p>
         <img src="https://img.shields.io/badge/LLM%20Assistant-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE" alt="LLM Assistant" />
@@ -149,19 +134,10 @@ My day-to-day work spans the full lifecycle of production systems: designing bac
       </p>
       <p><code>Python</code> · <code>LangChain</code> · <code>Groq</code> · <code>ChromaDB</code> · <code>Sentence-Transformers</code> · <code>Streamlit</code></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Rahul-Sanskar/Odoo-Hackathon-Bol-tech">AI-Powered Skill Swap Platform</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Semantic%20ML-0F172A?style=flat-square&logo=scikitlearn&logoColor=A855F7" alt="Semantic ML" />
-        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
-      </p>
-      <p>
-        Full-stack skill sharing and mentoring engine built for Odoo Hackathon 2025, powered by <strong>Sentence-BERT</strong> semantic matching, fuzzy skill autocomplete, availability-overlap scoring, and embedding-based learning path recommendations.
-      </p>
-      <p><code>Python</code> · <code>FastAPI</code> · <code>Sentence-BERT</code> · <code>ML Models</code> · <code>Git LFS</code></p>
-    </td>
   </tr>
 </table>
+
+<p><sub>More hackathon &amp; full-stack engineering builds: <a href="https://github.com/Rahul-Sanskar/Odoo-Hackathon-Bol-tech">AI Skill Swap Platform (Sentence-BERT &amp; FastAPI) ↗</a> · <a href="https://github.com/Rahul-Sanskar/Boltech_HRMS_Odoo_Adamas_Hackathon_4th_July_2026">Boltech HRMS Portal ↗</a></sub></p>
 
 ### Selected Product & Client Systems *(Private / No Public Repository)*
 
@@ -187,6 +163,78 @@ My day-to-day work spans the full lifecycle of production systems: designing bac
     </td>
   </tr>
 </table>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+## Websites & Production Web Platforms
+
+> Production corporate websites, 3D interactive experiences, and commercial client web builds engineered for performance, motion design, and conversion.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rahul-Sanskar/Glocious-main-website">Glocious Infotech — Corporate Platform</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js%20%26%20GSAP-0F172A?style=flat-square&logo=nextdotjs&logoColor=22D3EE" alt="Next.js and GSAP" />
+        <img src="https://img.shields.io/badge/Live-0E7490?style=flat-square" alt="Live Website" />
+      </p>
+      <p>
+        Flagship B2B website for Glocious Infotech featuring fluid motion choreography, Lenis smooth scroll physics, and responsive enterprise service pages.
+        <br />
+        <a href="https://www.glocious.com">Live Website ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Rahul-Sanskar/Glocious-main-website">Next.js Repo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Rahul-Sanskar/glocious-redesign">Static Redesign ↗</a>
+      </p>
+      <p><code>Next.js</code> · <code>React</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>GSAP</code> · <code>Framer Motion</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rahul-Sanskar/Glocious-IVR-Website">Glocious IVR — Interactive 3D Platform</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/3D%20%26%20Telecom%20Web-0F172A?style=flat-square&logo=threedotjs&logoColor=38BDF8" alt="3D and Telecom Web" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+      </p>
+      <p>
+        Animation-driven IVR solutions website pairing Next.js App Router performance with lazy-loaded Three.js 3D particle scenes, smooth scroll physics, and modular service architecture.
+      </p>
+      <p><code>Next.js</code> · <code>React 19</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>GSAP</code> · <code>Tailwind CSS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rahul-Sanskar/My-Portfolio-Website">Rahul Sanskar — Interactive 3D Portfolio</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/WebGL%20%26%20Physics-0F172A?style=flat-square&logo=react&logoColor=22D3EE" alt="WebGL and Physics" />
+        <img src="https://img.shields.io/badge/Live-0E7490?style=flat-square" alt="Live Website" />
+      </p>
+      <p>
+        Open-source 3D developer portfolio featuring interactive WebGL character scenes, Rapier physics tech-stack spheres, and GSAP scroll timelines.
+        <br />
+        <a href="https://rahulsanskarportfolio.netlify.app">Live Portfolio ↗</a> &nbsp;·&nbsp; <a href="https://github.com/Rahul-Sanskar/My-Portfolio-Website">Source Repo ↗</a>
+      </p>
+      <p><code>React</code> · <code>TypeScript</code> · <code>Three.js</code> · <code>WebGL</code> · <code>Rapier</code> · <code>GSAP</code> · <code>Vite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rahul-Sanskar/rsbiz-redesign">RSBIZ Pvt. Ltd. — Corporate Website</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Corporate%20Web-0F172A?style=flat-square&logo=vite&logoColor=A855F7" alt="Corporate Web" />
+        <img src="https://img.shields.io/badge/Public%20Repo-0E7490?style=flat-square" alt="Public Repository" />
+      </p>
+      <p>
+        Editorial, high-contrast corporate website for RSBIZ Pvt. Ltd. (Communications, Digital &amp; Technology) built with motion reveals, animated service tickers, interactive FAQs, and enquiry handling.
+      </p>
+      <p><code>React</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Framer Motion</code> · <code>Lucide</code></p>
+    </td>
+  </tr>
+</table>
+
+### Client & Commercial Web Deliveries
+
+| Website / Brand | Category | Stack | Repository |
+| :--- | :--- | :--- | :--- |
+| **Court Marriage Seva** | Legal & Registration Services | `React` · `React Router` · `CSS3` | [courtmarriageseva ↗](https://github.com/Rahul-Sanskar/courtmarriageseva) |
+| **The Redbricks** | Real Estate (Navi Mumbai) | `React` · `Framer Motion` · `React Router` | [The-Redbricks-Revamp ↗](https://github.com/Rahul-Sanskar/The-Redbricks-Revamp) |
+| **Braj Murliwala — Barsana Scheme** | Real Estate Development Portal | `Next.js` · `TypeScript` · `Tailwind CSS` | [brajmurliwala-barsana_scheme-website ↗](https://github.com/Rahul-Sanskar/brajmurliwala-barsana_scheme-website) |
+| **Ruparel Realty & Urban Kurla** | Residential Developers (Mumbai) | `HTML5` · `CSS3` · `JavaScript` | [ruparel-full ↗](https://github.com/Rahul-Sanskar/ruparel-full) · [ruparel-urbankurla ↗](https://github.com/Rahul-Sanskar/ruparel-urbankurla) |
+| **Gondal Infra (Hero Industrial Park 3)** | Industrial Infrastructure | `HTML5` · `CSS3` · `JavaScript` | [Gondal-Infra ↗](https://github.com/Rahul-Sanskar/Gondal-Infra) |
+| **Commercial & Real Estate Campaigns** | Property & Developer Showcases | `HTML5` · `CSS3` · `JavaScript` | [ajmera-group ↗](https://github.com/Rahul-Sanskar/ajmera-group) · [troika-ajmera ↗](https://github.com/Rahul-Sanskar/troika-ajmera) · [Bhutani-PPR ↗](https://github.com/Rahul-Sanskar/Bhutani-PPR) · [PrestigePro ↗](https://github.com/Rahul-Sanskar/PrestigePro) · [Pragati-business-square ↗](https://github.com/Rahul-Sanskar/Pragati-business-square) · [shapoorji ↗](https://github.com/Rahul-Sanskar/shapoorji) · [swabhumi ↗](https://github.com/Rahul-Sanskar/swabhumi) |
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
